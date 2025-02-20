@@ -1,6 +1,7 @@
 import { IconPhAppleLogoFill } from "./IconPhAppleLogoFill";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { useState } from "react";
 
 interface DownloadButtonProps {
   className?: string;
@@ -11,14 +12,22 @@ export function DownloadButton({
   className,
   variant = "default",
 }: DownloadButtonProps) {
+  const [message, setMessage] = useState("Coming Soon");
+
   const handleDownload = () => {
-    // Create a link element
+    // Temporarily disabled download functionality
+    // Original implementation:
+    /*
     const link = document.createElement("a");
     link.href = "/litelight-20250201.zip";
     link.download = "litelight-20250201.zip";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
+    */
+
+    setMessage("Stay tuned - we're almost ready!");
+    setTimeout(() => setMessage("Coming Soon"), 2000);
   };
 
   return (
@@ -33,7 +42,7 @@ export function DownloadButton({
       )}
     >
       <IconPhAppleLogoFill />
-      <span>Download for Mac</span>
+      <span>{message}</span>
     </Button>
   );
 }
