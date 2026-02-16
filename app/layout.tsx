@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Inter, Cormorant_Garamond } from "next/font/google";
 import type React from "react";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const cormorantGaramond = Cormorant_Garamond({
@@ -36,6 +37,7 @@ export default function RootLayout({
         className={`${inter.className} ${inter.variable} ${cormorantGaramond.variable}`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
