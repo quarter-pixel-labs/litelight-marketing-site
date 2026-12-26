@@ -339,7 +339,7 @@ export default function Home() {
         <span className="font-light">ℓ</span>ight: An exploration of energy
         impact by{" "}
         <a
-          href="https://www.quarterpixellabs.com/"
+          href="https://quarterpixellabs.com/"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-gray-300 transition-colors"
